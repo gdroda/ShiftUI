@@ -9,4 +9,9 @@ namespace ShiftUI
         DateTime ShiftStart,
         DateTime ShiftEnd,
         int ShiftDuration);
+
+    public record class ShiftPost(
+        DateTime ShiftStart,
+        DateTime ShiftEnd,
+        int ShiftDuration);
 }
